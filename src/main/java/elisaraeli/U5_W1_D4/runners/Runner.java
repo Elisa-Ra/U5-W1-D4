@@ -1,6 +1,7 @@
 package elisaraeli.U5_W1_D4.runners;
 
 import elisaraeli.U5_W1_D4.entities.Bevanda;
+import elisaraeli.U5_W1_D4.entities.Menu;
 import elisaraeli.U5_W1_D4.entities.Pizza;
 import elisaraeli.U5_W1_D4.entities.Topping;
 import elisaraeli.U5_W1_D4.services.BevandaService;
@@ -63,6 +64,11 @@ public class Runner implements CommandLineRunner {
 
         log.info("Topping in ordine di prezzo decrescente");
         toppingService.toppingByPrezzoDesc().forEach(t -> log.info(t.toString()));
+
+        Menu menu = ctx.getBean(Menu.class);
+
+        log.info("MENU: ");
+        menu.getProdottiMenu().forEach(p -> log.info(p.toString()));
 
     }
 

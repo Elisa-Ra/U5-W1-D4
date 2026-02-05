@@ -1,10 +1,10 @@
 package elisaraeli.U5_W1_D4.config;
 
-import elisaraeli.U5_W1_D4.entities.Bevanda;
-import elisaraeli.U5_W1_D4.entities.Pizza;
-import elisaraeli.U5_W1_D4.entities.Topping;
+import elisaraeli.U5_W1_D4.entities.*;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+
+import java.util.List;
 
 @Configuration
 public class ConfigClass {
@@ -67,5 +67,13 @@ public class ConfigClass {
     @Bean
     public Bevanda vino() {
         return new Bevanda("Vino (0.75l, 13%)", 7.49, 607);
+    }
+
+    /// ///// MENU ////////
+    @Bean
+    public Menu menu(List<Prodotti> prodotti) {
+        Menu menu = new Menu();
+        prodotti.forEach(menu::addProdotto);
+        return menu;
     }
 }
