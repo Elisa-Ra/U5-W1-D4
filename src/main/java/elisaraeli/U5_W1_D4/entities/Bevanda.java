@@ -9,6 +9,7 @@ import lombok.*;
 @NoArgsConstructor
 @Getter
 @Setter
+// il @ToString(callSuper = true) serve per far stampare al toString anche i campi della superclasse
 @ToString(callSuper = true)
 public class Bevanda extends Prodotti {
 
