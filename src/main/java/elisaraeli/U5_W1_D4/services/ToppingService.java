@@ -28,4 +28,10 @@ public class ToppingService {
     public List<Topping> findAll() {
         return toppingRepository.findAll();
     }
+
+    public List<Topping> toppingByPrezzoDesc() {
+        return toppingRepository.findAllOrderByPrezzoDesc();
+    }
+
+
 }

@@ -28,4 +28,9 @@ public class PizzaService {
     public List<Pizza> findAll() {
         return pizzaRepository.findAll();
     }
+
+    public List<Pizza> findByPrezzoLessThan(double prezzo) {
+        return pizzaRepository.findByPrezzoLessThan(prezzo);
+    }
+
 }
