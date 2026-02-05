@@ -39,10 +39,22 @@ public class Runner implements CommandLineRunner {
         Pizza pizza = ctx.getBean("hawaiana", Pizza.class);
         Bevanda bevanda = ctx.getBean("limonata", Bevanda.class);
         Topping topping = ctx.getBean("prosciutto", Topping.class);
+        Pizza pizza1 = ctx.getBean("pizzaSalame", Pizza.class);
+        Bevanda bevanda1 = ctx.getBean("vino", Bevanda.class);
+        Topping topping1 = ctx.getBean("formaggio", Topping.class);
+        Pizza pizza2 = ctx.getBean("margherita", Pizza.class);
+        Bevanda bevanda2 = ctx.getBean("acqua", Bevanda.class);
+        Topping topping2 = ctx.getBean("ananas", Topping.class);
 
-        // toppingService.save(topping);
-        //  bevandaService.save(bevanda);
-        // pizzaService.save(pizza);
+        toppingService.save(topping);
+        bevandaService.save(bevanda);
+        pizzaService.save(pizza);
+        toppingService.save(topping1);
+        bevandaService.save(bevanda1);
+        pizzaService.save(pizza1);
+        toppingService.save(topping2);
+        bevandaService.save(bevanda2);
+        pizzaService.save(pizza2);
 
         log.info("Dati salvati correttamente!");
         log.info("Pizze con prezzo minore di 6 euro ");
